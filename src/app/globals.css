@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), sans-serif;
+  --font-outfit: var(--font-outfit), sans-serif;
+  
+  --color-brand-primary: #0E9F6E;
+  --color-brand-dark: #047857;
+  --color-brand-light: #DCFCE7;
+  --color-brand-bg-dark: #0B0F19; /* premium deep dark */
+  --color-brand-card-dark: #161E2E; /* premium dark gray for cards */
+  --color-brand-text-dark: #111827;
+  --color-brand-text-light: #F8FAFC;
+  --color-brand-gray-light: #F3F4F6;
+  
+  --shadow-premium: 0 10px 30px -10px rgba(14, 159, 110, 0.15);
+  --shadow-premium-hover: 0 20px 40px -15px rgba(14, 159, 110, 0.25);
+  
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+:root {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FFFFFF;
+  color: #111827;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0F19;
+}
+::-webkit-scrollbar-thumb {
+  background: #047857;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0E9F6E;
+}
+
+/* Custom glassmorphism utilities */
+.glass-nav {
+  background: rgba(11, 15, 25, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card-light {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(14, 159, 110, 0.1);
+}
+
+/* Creative Hero Section Shapes */
+.hero-circle-accent {
+  background: radial-gradient(circle, rgba(14, 159, 110, 0.25) 0%, rgba(4, 120, 87, 0) 70%);
+}
+
+.hero-glow {
+  box-shadow: 0 0 100px 10px rgba(14, 159, 110, 0.2);
+}
+
+/* Heading utility */
+.heading-outfit {
+  font-family: var(--font-outfit);
+}
