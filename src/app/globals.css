@@ -4,17 +4,17 @@
   --font-sans: var(--font-inter), sans-serif;
   --font-outfit: var(--font-outfit), sans-serif;
   
-  --color-brand-primary: #0E9F6E;
-  --color-brand-dark: #047857;
-  --color-brand-light: #DCFCE7;
-  --color-brand-bg-dark: #0B0F19; /* premium deep dark */
-  --color-brand-card-dark: #161E2E; /* premium dark gray for cards */
+  --color-brand-primary: #DC2626; /* Aggressive Red (Red 600) */
+  --color-brand-dark: #991B1B; /* Deep Dark Red (Red 800) */
+  --color-brand-light: #FEE2E2; /* Light Red Background/Accent (Red 100) */
+  --color-brand-bg-dark: #0B0F19; /* Premium deep dark background */
+  --color-brand-card-dark: #161E2E; /* Premium dark gray for cards */
   --color-brand-text-dark: #111827;
   --color-brand-text-light: #F8FAFC;
   --color-brand-gray-light: #F3F4F6;
   
-  --shadow-premium: 0 10px 30px -10px rgba(14, 159, 110, 0.15);
-  --shadow-premium-hover: 0 20px 40px -15px rgba(14, 159, 110, 0.25);
+  --shadow-premium: 0 10px 30px -10px rgba(220, 38, 38, 0.25);
+  --shadow-premium-hover: 0 20px 40px -15px rgba(220, 38, 38, 0.4);
   
   --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
 }
@@ -30,7 +30,7 @@ body {
   overflow-x: hidden;
 }
 
-/* Custom scrollbar */
+/* Custom scrollbar in Aggressive Red */
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -38,11 +38,11 @@ body {
   background: #0B0F19;
 }
 ::-webkit-scrollbar-thumb {
-  background: #047857;
+  background: #991B1B;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #0E9F6E;
+  background: #DC2626;
 }
 
 /* Custom glassmorphism utilities */
@@ -64,16 +64,16 @@ body {
   background: rgba(255, 255, 255, 0.8);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border: 1px solid rgba(14, 159, 110, 0.1);
+  border: 1px solid rgba(220, 38, 38, 0.15);
 }
 
-/* Creative Hero Section Shapes */
+/* Creative Hero Section Shapes - adapted to Red */
 .hero-circle-accent {
-  background: radial-gradient(circle, rgba(14, 159, 110, 0.25) 0%, rgba(4, 120, 87, 0) 70%);
+  background: radial-gradient(circle, rgba(220, 38, 38, 0.3) 0%, rgba(153, 27, 27, 0) 70%);
 }
 
 .hero-glow {
-  box-shadow: 0 0 100px 10px rgba(14, 159, 110, 0.2);
+  box-shadow: 0 0 100px 10px rgba(220, 38, 38, 0.25);
 }
 
 /* Heading utility */
